@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0714">
+  <title>AM TOOLS — Alight Motion Presets & Tools</title>
+  <style>
+    :root{--bg:#090611;--panel:#140d20;--panel2:#1b122a;--purple:#9b5cff;--pink:#d65cff;--text:#f7f2ff;--muted:#aa9bbd;--line:#30213f}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#402064 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif}
+    button,input{font:inherit}a{color:inherit;text-decoration:none}.wrap{max-width:1100px;margin:auto;padding:0 20px}
+    header{position:sticky;top:0;z-index:10;background:#0b0714eF;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
+    .nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}.logo{font-weight:950;letter-spacing:1.5px;font-size:21px}.logo span{color:var(--purple)}nav{display:flex;gap:22px;color:var(--muted);font-size:13px}nav a:hover{color:white}
+    .hero{padding:72px 0 44px;text-align:center}.tag{display:inline-flex;border:1px solid #7540a6;background:#211332;color:#dcbcff;padding:7px 12px;border-radius:99px;font-size:11px;font-weight:800;letter-spacing:1.2px}
+    h1{font-size:clamp(38px,8vw,68px);line-height:1.02;margin:20px 0 14px;letter-spacing:-2.5px}.grad{background:linear-gradient(90deg,#fff,#c18aff 55%,#e46cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{color:var(--muted);max-width:580px;margin:0 auto 25px;line-height:1.7;font-size:14px}.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+    .btn{border:0;border-radius:12px;padding:12px 17px;background:linear-gradient(110deg,#8746ef,#c14ee7);color:white;font-weight:800;cursor:pointer;box-shadow:0 8px 30px #8b43d533}.btn.secondary{background:#21172e;border:1px solid var(--line);box-shadow:none}.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+    section{padding:28px 0 42px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:17px}.eyebrow{color:#bd8cff;font-size:11px;font-weight:900;letter-spacing:1.4px}.section-head h2{font-size:25px;margin:5px 0 0}.muted{color:var(--muted);font-size:13px;line-height:1.6}
+    .panel{background:linear-gradient(145deg,#1a1127,#100b19);border:1px solid var(--line);border-radius:20px;padding:20px}
+    .searchbar{display:flex;gap:9px}.searchbar input,.field{width:100%;background:#0c0812;border:1px solid #3a294a;color:white;border-radius:12px;padding:13px 14px;outline:none;min-width:0}.searchbar input:focus,.field:focus{border-color:var(--purple)}
+    .hint{font-size:11px;color:var(--muted);margin:10px 2px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:17px;min-height:150px}.tile .ico{width:38px;height:38px;border-radius:12px;background:#2c1942;display:grid;place-items:center;font-size:19px;margin-bottom:14px}.tile h3{margin:0 0 7px;font-size:15px}.tile p{margin:0;color:var(--muted);font-size:12px;line-height:1.6}
+    .tool-layout{display:grid;grid-template-columns:1fr 1fr;gap:14px}.upload{border:1px dashed #67428b;border-radius:14px;padding:20px;text-align:center;background:#100a19}.upload input{max-width:100%;margin-top:12px;color:var(--muted);font-size:12px}.preview{display:none;width:100%;max-height:260px;object-fit:contain;background:#08050c;border-radius:12px;margin-top:14px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:13px}.row label{font-size:12px;color:var(--muted)}select{background:#0c0812;color:white;border:1px solid #3a294a;border-radius:10px;padding:10px}.status{font-size:12px;color:#c9b8da;margin-top:10px;min-height:18px}
+    .notice{border-left:3px solid #a75bff;padding:11px 13px;background:#1b1028;border-radius:0 10px 10px 0;color:#cdb9df;font-size:12px;line-height:1.6;margin-top:14px}
+    footer{border-top:1px solid #ffffff12;padding:25px 0 35px;color:var(--muted);font-size:12px;text-align:center}
+    @media(max-width:720px){nav{gap:12px;font-size:11px}.grid{grid-template-columns:1fr 1fr}.tool-layout{grid-template-columns:1fr}.hero{padding-top:55px}.section-head h2{font-size:22px}}
+    @media(max-width:430px){.wrap{padding:0 14px}.grid{grid-template-columns:1fr}.nav{height:60px}nav{gap:9px}.logo{font-size:18px}.searchbar{flex-direction:column}.searchbar .btn{width:100%}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#">AM <span>TOOLS</span></a><nav><a href="#preset">Preset</a><a href="#tools">Tools</a><a href="#about">Tentang</a></nav></div></header>
+<main>
+  <div class="wrap hero">
+    <span class="tag">✦ CREATIVE EDITING HUB</span>
+    <h1>EDIT LEBIH <span class="grad">SATSET.</span></h1>
+    <p>Tempat simpel buat mencari inspirasi preset Alight Motion dan mencoba tools editing langsung dari browser HP kamu.</p>
+    <div class="actions"><a class="btn" href="#preset">Cari Preset</a><a class="btn secondary" href="#tools">Buka Tools</a></div>
+  </div>
+  <section id="preset"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">ALIGHT MOTION</div><h2>Cari preset AM</h2></div><span class="muted">TikTok search</span></div>
+    <div class="panel">
+      <div class="searchbar"><input id="presetQuery" placeholder="Contoh: jedag jedug, shake, velocity..." aria-label="Cari preset"><button class="btn" onclick="searchPreset()">Cari preset ↗</button></div>
+      <p class="hint">Masukkan kata kunci. Tombol akan membuka hasil pencarian TikTok di tab baru.</p>
+    </div>
+    <div class="grid" style="margin-top:14px">
+      <div class="tile"><div class="ico">⚡</div><h3>Jedag Jedug</h3><p>Preset beat, shake, dan transisi cepat.</p></div>
+      <div class="tile"><div class="ico">🎬</div><h3>Velocity</h3><p>Inspirasi speed ramp dan slow motion.</p></div>
+      <div class="tile"><div class="ico">💜</div><h3>Shake & Glow</h3><p>Efek getar, cahaya, dan color grading.</p></div>
+    </div>
+  </div></section>
+  <section id="tools"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">BROWSER TOOLS</div><h2>Tools editing</h2></div></div>
+    <div class="tool-layout">
+      <div class="panel">
+        <h3 style="margin:0 0 7px">🖼️ Photo HD Enlarger</h3><p class="muted">Perbesar dimensi foto menggunakan canvas browser. Ini bukan AI detail reconstruction.</p>
+        <div class="upload"><strong>Pilih foto kamu</strong><br><span class="muted">JPG, PNG, atau WebP</span><br><input id="photoInput" type="file" accept="image/*"><img id="photoPreview" class="preview" alt="Preview foto"></div>
+        <div class="row"><label for="scale">Ukuran output</label><select id="scale"><option value="2">2× lebih besar</option><option value="3">3× lebih besar</option><option value="4">4× lebih besar</option></select><button class="btn" onclick="upscalePhoto()">Proses foto</button></div>
+        <div id="photoStatus" class="status"></div>
+        <canvas id="canvas" hidden></canvas>
+      </div>
+      <div class="panel">
+        <h3 style="margin:0 0 7px">🎞️ Video HD</h3><p class="muted">Siapkan file video dan lanjutkan proses kualitas di editor video pilihanmu.</p>
+        <div class="upload"><strong>Pilih video</strong><br><span class="muted">MP4, WebM, atau MOV</span><br><input id="videoInput" type="file" accept="video/*"></div>
+        <div id="videoStatus" class="status">Belum ada video dipilih.</div>
+        <div class="notice">Browser statis ini belum memiliki mesin AI untuk meningkatkan detail video atau mengekspor ulang video HD. Gunakan fitur enhance/upscale di aplikasi editor khusus untuk hasil tersebut.</div>
+      </div>
+    </div>
+  </div></section>
+  <section id="about"><div class="wrap"><div class="panel"><div class="eyebrow">ABOUT AM TOOLS</div><h2 style="margin:7px 0">Satu halaman, banyak kebutuhan.</h2><p class="muted">AM TOOLS adalah halaman komunitas untuk membantu pencarian inspirasi editing. Preset dan konten dari TikTok dimiliki oleh kreator masing-masing. Website ini tidak berafiliasi dengan Alight Motion atau TikTok.</p></div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> AM TOOLS · Made for creators</div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  function searchPreset(){
+    const q=document.getElementById('presetQuery').value.trim();
+    if(!q){document.getElementById('presetQuery').focus();return;}
+    window.open('https://www.tiktok.com/search?q='+encodeURIComponent(q+' preset alight motion'),'_blank','noopener');
+  }
+  document.getElementById('presetQuery').addEventListener('keydown',e=>{if(e.key==='Enter')searchPreset();});
+  let loadedImage=null;
+  document.getElementById('photoInput').addEventListener('change',e=>{
+    const file=e.target.files&&e.target.files[0];if(!file)return;
+    if(!file.type.startsWith('image/'))return;
+    const url=URL.createObjectURL(file);const img=document.getElementById('photoPreview');
+    img.onload=()=>{loadedImage=img;document.getElementById('photoStatus').textContent=`Foto siap · ${img.naturalWidth} × ${img.naturalHeight}px`;};
+    img.src=url;img.style.display='block';
+  });
+  function upscalePhoto(){
+    const status=document.getElementById('photoStatus');
+    if(!loadedImage){status.textContent='Pilih foto terlebih dahulu.';return;}
+    const factor=Number(document.getElementById('scale').value);
+    const w=loadedImage.naturalWidth*factor,h=loadedImage.naturalHeight*factor;
+    if(w*h>40000000){status.textContent='Ukuran terlalu besar untuk browser HP. Coba pilihan 2× atau foto lebih kecil.';return;}
+    const canvas=document.getElementById('canvas');canvas.width=w;canvas.height=h;
+    const ctx=canvas.getContext('2d');ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
+    ctx.drawImage(loadedImage,0,0,w,h);
+    canvas.toBlob(blob=>{
+      if(!blob){status.textContent='Gagal memproses foto.';return;}
+      const a=document.createElement('a');const url=URL.createObjectURL(blob);
+      a.href=url;a.download='am-tools-hd.png';document.body.appendChild(a);a.click();a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),1000);
+      status.textContent=`Selesai · ${w} × ${h}px · file PNG diunduh.`;
+    },'image/png');
+  }
+  document.getElementById('videoInput').addEventListener('change',e=>{
+    const f=e.target.files&&e.target.files[0];document.getElementById('videoStatus').textContent=f?`Dipilih: ${f.name} (${(f.size/1048576).toFixed(1)} MB).`:'Belum ada video dipilih.';
+  });
+</script>
+</body>
+</html>
